@@ -18,15 +18,17 @@ class _HomeViewState extends State<HomeView> {
       key: scaffoldKey,
       drawer: const CustomDrawer(),
       backgroundColor: const Color(0xffDBDBDB),
-      appBar: AppBar(
-        backgroundColor: Colors.black,
-        leading: IconButton(
-          icon: const Icon(Icons.menu, color: Colors.white),
-          onPressed: () {
-            scaffoldKey.currentState!.openDrawer();
-          },
-        ),
-      ),
+      appBar: MediaQuery.sizeOf(context).width - 32 < 900
+          ? AppBar(
+              backgroundColor: Colors.black,
+              leading: IconButton(
+                icon: const Icon(Icons.menu, color: Colors.white),
+                onPressed: () {
+                  scaffoldKey.currentState!.openDrawer();
+                },
+              ),
+            )
+          : null,
       body: const HomeViewBody(),
     );
   }

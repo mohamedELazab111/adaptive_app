@@ -18,8 +18,9 @@ class CustomDrawer extends StatelessWidget {
       child: Column(
         children: [
           const DrawerHeader(
-            child: Icon(FontAwesomeIcons.solidHeart, size: 50),
+            child: Icon(FontAwesomeIcons.solidHeart, size: 56),
           ),
+          const SizedBox(height: 16),
           CustomDrawerItemsListView(drawerItems: drawerItems),
         ],
       ),
